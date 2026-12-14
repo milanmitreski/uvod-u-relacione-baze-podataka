@@ -189,9 +189,9 @@ SELECT * FROM DA.STUDENT_PODACI;
 	nakon izvrsavanja naredbe koristimo NEW/OLD vrednosti.
 
 		- OLD vrednost referencira red koji se nalazi u tabeli pre izvrsavanja
-		  naredbe i on se moze referencirati iskljucivo u BEFORE okidacu.
+		  naredbe.
 		- NEW vrednost referencira red koji ce se naci u tabeli nakon izvrsavanja
-		  naredbe i on se moze referencirati u proizvoljnom okidacu.
+		  naredbe.
 
 	Takodje treba imati na umu kada uopste postoje OLD/NEW vrednosti:
 
