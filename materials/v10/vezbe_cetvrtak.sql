@@ -200,6 +200,11 @@ SELECT * FROM DA.STUDENT_PODACI;
 		- NEW vrednost ne postoji pri naredbi DELETE
 			-> brisemo red iz tabele, nece ostati nakon DELETE naredbe
 
+	Ukoliko unutar okidača moramo pristupati vrednostima OLD i NEW, baza DB2 zahteva REFERENCING klauzu, tj.
+	zadavanje imena (aliasa) za reference OLD i NEW. Razlog za to je taj što DB2 nema podrazumevana imena za te
+	vrednosti. U nekim drugim bazama (npr. PostgreSQL, Oracle, ...) postoje podrazumevana imena, pa klauza REFERENCING
+	nije neophodna.
+
 	TEHNICKA NAPOMENA: Kada radimo sa triggerima u većini slučajva ćemo imati
 	više naredbi u telu i te naredbe treba razdvojiti sa ";". Ali ako ";"
 	iskoistimo unutar kreiranja triggera (koji je jedna komanda), onda ne možemo
