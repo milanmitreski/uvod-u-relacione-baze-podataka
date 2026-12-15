@@ -282,8 +282,8 @@ predmet[id_predmeta]
             
         Napomena: Ako radimo nad dve tabele, na primer predmet i ispit. 
         U rezultatu možemo izdvojiti samo kolone iz na primer predmeta, 
-        ali onda kolone iz ispita ne možemo imati u where. Da bi u ovom
-        slučaju gli da koristimo kolone iz where potrebno je da ispisujemo
+        ali onda kolone iz ispita ne možemo imati u where. Da bismo u ovom
+        slučaju mogli da koristimo kolone iz where potrebno je da ispisujemo
         bar jednu kolonu iz tabele ispit (ne nužno onu koju koristimo) 
         ili da koristimo exists/forall.
             
