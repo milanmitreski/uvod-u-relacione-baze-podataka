@@ -98,7 +98,7 @@ FROM DA.PREDMET;
 
 SELECT *
 FROM DA.DOSIJE
-WHERE MESTORODJENJA LIKE '_o%' ; -- U LIKE se moze koristii _ koja predstavlja 1 karakter
+WHERE MESTORODJENJA LIKE '_o%' ; -- U LIKE se moze koristiti _ koja predstavlja 1 karakter
                                  --                         % koji predstavlja 0 ili vise karaktera
 
 -- 19. Napraviti masku koja bi mogla da prepozna string %x_
